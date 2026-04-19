@@ -1,0 +1,77 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "secondary-container": "#006b5b",
+        "surface-dim": "#0e0e0e",
+        "surface-variant": "#262626",
+        "on-tertiary-fixed-variant": "#625600",
+        "primary-container": "#ff709e",
+        "secondary-dim": "#00efce",
+        "tertiary": "#ffe96c",
+        "on-surface-variant": "#adaaaa",
+        "on-primary-fixed": "#000000",
+        "on-tertiary-container": "#584d00",
+        "primary-fixed-dim": "#ff5290",
+        "error": "#ff6e84",
+        "surface-container-lowest": "#000000",
+        "on-primary-fixed-variant": "#5d002a",
+        "surface": "#0e0e0e",
+        "outline-variant": "#484847",
+        "surface-container": "#1a1919",
+        "primary-fixed": "#ff709e",
+        "background": "#0e0e0e",
+        "on-secondary-fixed": "#00483d",
+        "secondary-fixed-dim": "#00efce",
+        "on-secondary": "#005d4f",
+        "secondary": "#26fedc",
+        "primary": "#ff89ab",
+        "on-secondary-fixed-variant": "#006859",
+        "on-secondary-container": "#ddfff5",
+        "on-error-container": "#ffb2b9",
+        "surface-container-low": "#131313",
+        "tertiary-dim": "#e5cd27",
+        "on-tertiary-fixed": "#433a00",
+        "surface-tint": "#ff89ab",
+        "primary-dim": "#e30071",
+        "surface-container-highest": "#262626",
+        "inverse-surface": "#fcf9f8",
+        "on-primary": "#62002d",
+        "error-container": "#a70138",
+        "on-surface": "#ffffff",
+        "inverse-primary": "#bc005c",
+        "outline": "#767575",
+        "on-tertiary": "#615500",
+        "tertiary-container": "#f4db36",
+        "error-dim": "#d73357",
+        "inverse-on-surface": "#565555",
+        "tertiary-fixed": "#f4db36",
+        "secondary-fixed": "#26fedc",
+        "on-error": "#490013",
+        "tertiary-fixed-dim": "#e5cd27",
+        "surface-container-high": "#201f1f",
+        "surface-bright": "#2c2c2c",
+        "on-primary-container": "#4c0021",
+        "on-background": "#ffffff"
+      },
+      "borderRadius": {
+        "DEFAULT": "1rem",
+        "lg": "2rem",
+        "xl": "3rem",
+        "full": "9999px"
+      },
+      "fontFamily": {
+        "headline": ["Space Grotesk", "sans-serif"],
+        "body": ["Plus Jakarta Sans", "sans-serif"],
+        "label": ["Plus Jakarta Sans", "sans-serif"]
+      }
+    }
+  },
+  plugins: [],
+}

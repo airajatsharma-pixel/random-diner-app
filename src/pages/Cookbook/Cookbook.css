@@ -1,0 +1,59 @@
+.cookbook-header {
+  @apply mb-12 text-center lg:text-left;
+}
+
+.search-bar-container {
+  @apply flex flex-col md:flex-row gap-6 mb-12 p-3 bg-surface-container rounded-[2rem] border border-outline-variant/10 shadow-lg;
+}
+
+.search-input-wrapper {
+  @apply flex-1 relative flex items-center bg-surface-container-highest rounded-2xl px-6 py-4;
+}
+
+.search-input {
+  @apply w-full bg-transparent border-none text-on-surface placeholder:text-on-surface-variant focus:ring-0 text-sm;
+}
+
+.filter-chip {
+  @apply px-6 py-3 rounded-xl bg-surface-container-high border border-outline-variant/20 text-xs font-bold uppercase tracking-widest text-on-surface-variant transition-all hover:bg-surface-variant hover:border-primary/40 cursor-pointer;
+}
+
+.filter-chip.active {
+  @apply bg-primary text-on-primary border-primary shadow-[0_0_15px_rgba(255,137,171,0.3)];
+}
+
+.recipe-grid {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8;
+}
+
+.recipe-card {
+  @apply bg-surface-container rounded-[2rem] overflow-hidden border border-outline-variant/10 shadow-md transition-all hover:-translate-y-2 hover:shadow-2xl hover:border-primary/20 group cursor-pointer;
+}
+
+.card-image-box {
+  @apply relative h-48 overflow-hidden;
+}
+
+.card-img {
+  @apply w-full h-full object-cover transition-transform duration-500 group-hover:scale-110;
+}
+
+.card-badge {
+  @apply absolute top-4 left-4 bg-tertiary/90 backdrop-blur-md text-on-tertiary px-3 py-1.5 rounded-full font-headline text-[10px] font-bold flex items-center gap-1.5;
+}
+
+.card-body {
+  @apply p-6;
+}
+
+.card-tags {
+  @apply flex flex-wrap gap-2 mb-4;
+}
+
+.tag-mini {
+  @apply text-[9px] font-black tracking-tighter uppercase px-2 py-0.5 bg-surface-variant text-on-surface-variant rounded-sm;
+}
+
+.empty-state {
+  @apply py-20 flex flex-col items-center justify-center text-center space-y-6 opacity-60;
+}

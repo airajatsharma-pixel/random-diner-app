@@ -1,0 +1,64 @@
+.result-container {
+  @apply min-h-[80vh] flex items-center justify-center p-4;
+}
+
+.result-card {
+  @apply w-full max-w-md bg-surface-container rounded-[2.5rem] overflow-hidden shadow-[0_30px_70px_rgba(0,0,0,0.6)] border border-outline-variant/10;
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+.result-image-container {
+  @apply relative h-64 overflow-hidden;
+}
+
+.result-image {
+  @apply w-full h-full object-cover;
+}
+
+.weirdness-badge {
+  @apply absolute top-4 right-4 bg-tertiary text-on-tertiary px-4 py-2 rounded-full font-headline text-xs font-bold flex items-center gap-2 shadow-lg;
+}
+
+.result-content {
+  @apply p-8 space-y-6;
+}
+
+.result-meta {
+  @apply flex items-center justify-between text-on-surface-variant;
+}
+
+.stars {
+  @apply flex text-tertiary;
+}
+
+.difficulty-badge {
+  @apply font-label text-[10px] items-center uppercase tracking-widest bg-surface-variant px-3 py-1 rounded-sm;
+}
+
+.tag-cloud {
+  @apply flex flex-wrap gap-2;
+}
+
+.tag {
+  @apply bg-surface-container-high border border-outline-variant/20 px-4 py-1.5 rounded-full font-label text-[10px] font-bold uppercase tracking-widest text-on-surface-variant;
+}
+
+.result-actions {
+  @apply p-8 pt-0 flex gap-4;
+}
+
+.btn-secondary-outline {
+  @apply flex-1 flex items-center justify-center gap-2 py-4 border-2 border-secondary text-secondary rounded-2xl font-headline font-bold uppercase tracking-widest hover:bg-secondary/10 transition-all;
+}
+
+.btn-primary-glow {
+  @apply flex-1 relative;
+}
+
+.btn-primary-glow .glow-bg {
+  @apply absolute inset-0 bg-primary blur-md opacity-60 transition-opacity rounded-2xl;
+}
+
+.btn-primary-glow .btn-content {
+  @apply relative w-full py-4 bg-primary text-on-primary font-headline font-bold uppercase tracking-widest rounded-2xl flex items-center justify-center gap-2;
+}

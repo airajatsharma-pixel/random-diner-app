@@ -1,0 +1,82 @@
+.recipe-header {
+  @apply relative w-full h-[400px] rounded-[2.5rem] overflow-hidden mb-12 shadow-[0_20px_60px_rgba(0,0,0,0.5)] border border-outline-variant/10 group;
+}
+
+.recipe-hero-img {
+  @apply w-full h-full object-cover transition-transform duration-700 group-hover:scale-105;
+}
+
+.recipe-hero-overlay {
+  @apply absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent flex flex-col justify-end p-8 sm:p-12;
+}
+
+.recipe-tags {
+  @apply flex gap-3 mb-6;
+}
+
+.recipe-tag {
+  @apply px-4 py-1 rounded-full font-headline text-[10px] font-bold uppercase tracking-widest;
+}
+
+.recipe-tag.spicy { @apply bg-primary text-on-primary shadow-[0_0_15px_rgba(255,137,171,0.4)]; }
+.recipe-tag.time { @apply bg-surface-variant text-on-surface-variant; }
+
+.recipe-grid {
+  @apply grid grid-cols-1 lg:grid-cols-3 gap-12 mb-12;
+}
+
+.recipe-sidebar {
+  @apply space-y-8;
+}
+
+.sidebar-card {
+  @apply bg-surface-container rounded-3xl p-8 border border-outline-variant/10 shadow-lg;
+}
+
+.ingredient-item {
+  @apply flex items-center gap-4 cursor-pointer group py-2;
+}
+
+.ingredient-checkbox {
+  @apply w-6 h-6 rounded-full border-2 border-outline transition-all flex items-center justify-center;
+}
+
+.ingredient-item.checked .ingredient-checkbox {
+  @apply bg-secondary border-secondary shadow-[0_0_10px_rgba(38,254,220,0.4)];
+}
+
+.ingredient-item.checked .ingredient-text {
+  @apply line-through text-on-surface-variant opacity-50;
+}
+
+.step-card {
+  @apply flex gap-6 mb-10 last:mb-0;
+}
+
+.step-number {
+  @apply flex-shrink-0 w-12 h-12 rounded-full bg-surface-variant border border-primary/20 flex items-center justify-center font-headline text-lg font-bold text-primary shadow-sm;
+}
+
+.step-content {
+  @apply space-y-2;
+}
+
+.share-btn {
+  @apply w-full sm:w-auto relative group;
+}
+
+.share-btn-glow {
+  @apply absolute inset-0 bg-primary blur-md opacity-60 group-hover:opacity-100 transition-opacity rounded-full;
+}
+
+.share-btn-content {
+  @apply relative px-12 py-5 bg-primary text-on-primary font-headline text-xl font-bold uppercase tracking-widest rounded-full flex items-center justify-center gap-3 transition-transform active:scale-95;
+}
+
+.safety-badge {
+  @apply w-full bg-surface-container-high border border-success-color/30 rounded-3xl p-6 flex items-center gap-6 shadow-[inset_0_1px_1px_rgba(255,255,255,0.05)];
+}
+
+.safety-icon {
+  @apply w-12 h-12 rounded-full bg-success-color/10 flex items-center justify-center text-success-color;
+}
